@@ -42,15 +42,99 @@
     border: 1px solid rgba(255, 255, 255, 0.35);
   }
 
+    .page-shell {
+        width: min(1180px, 100%);
+        margin: 0 auto;
+        padding: 48px 16px;
+    }
+
+    .page-header {
+        text-align: center;
+        margin-bottom: 24px;
+    }
+
+    .page-header h1 {
+        margin: 0;
+        color: white;
+    }
+
+    .carousel-grid,
+    .text-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .carousel-grid {
+        margin-bottom: 24px;
+    }
+
+    .carousel-card,
+    .text-card,
+    .ticket-card {
+        min-width: 0;
+    }
+
+    .carousel-card {
+        overflow: hidden;
+    }
+
+    .carousel-card .carousel,
+    .carousel-card .carousel-inner,
+    .carousel-card .carousel-item {
+        height: 420px;
+    }
+
+    .carousel-card .carousel-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .text-card {
+        height: 100%;
+    }
+
+    .ticket-section {
+        margin-top: 24px;
+    }
+
+    .ticket-card {
+        max-width: 780px;
+        margin: 0 auto;
+    }
+
+    @media (max-width: 767.98px) {
+        .page-shell {
+            padding: 24px 12px;
+        }
+
+        .carousel-grid,
+        .text-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .carousel-card .carousel,
+        .carousel-card .carousel-inner,
+        .carousel-card .carousel-item {
+            height: 330px;
+        }
+
+        h1 {
+            font-size: 2.4rem;
+        }
+    }
+
 </style>
 <body>
-    <div class="d-flex align-items-center justify-content-center min-vh-100 p-3">
-        <div class="glass-card rounded-4 p-4 shadow-lg w-100" style="max-width: 580px;">
-            <h1 class="display-6 mb-4 text-white">Diane with an E</h1>
+    <main class="page-shell">
+        <header class="page-header">
+            <h1 class="display-6 text-white">Diane with an E</h1>
+        </header>
 
-            Espacio del universo dedicado a amortzito bb...
-
-            <div id="dianaCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <section class="carousel-grid" aria-label="Memories">
+            <div class="glass-card carousel-card rounded-4 p-3 shadow-lg">
+                <div id="dianaCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
                 <div class="carousel-inner">
                     <div class="carousel-item active" data-bs-interval="10000">
                         <img src="1.JPG" class="d-block w-100" alt="Slide 1">
@@ -132,9 +216,11 @@
                 </button>
             </div>
 
-            <div id="dianaCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            </div>
+            <div class="glass-card carousel-card rounded-4 p-3 shadow-lg">
+            <div id="dianaCarouselSecond" class="carousel slide carousel-fade" data-bs-ride="carousel">
                 <div class="carousel-inner">
-                    <div class="carousel-item" data-bs-interval="10000">
+                    <div class="carousel-item active" data-bs-interval="10000">
                         <img src="12.JPG" class="d-block w-100" alt="Slide 12">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Malinalco</p>
@@ -147,7 +233,7 @@
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="15.JPG" class="d-block w-100" alt="Slide 14">
+                        <img src="15.JPEG" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Cosmovitral</p>
                         </div>
@@ -159,13 +245,13 @@
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="17.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="17.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Pai de limommmm</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="18.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="18.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Medieval</p>
                         </div>
@@ -177,94 +263,95 @@
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="20.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="20.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Lokiar en boda</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="21.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="21.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>El panquesito mas pequeño del universo</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="22.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="22.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Capechito</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="23.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="23.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Maquinitas</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="24.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="24.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Cumple amortzito</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="25.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="25.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Targaryens</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="26.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="26.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Segunda ejecución de truchas</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="27.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="27.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Cremmmmpas</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="28.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="28.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Vikingos 2</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="29.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="29.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Slayer</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="30.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="30.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Biblioteca</p>
                         </div>
                     </div>
                     <div class="carousel-item" data-bs-interval="10000">
-                        <img src="32.HEIC" class="d-block w-100" alt="Slide 14">
+                        <img src="32.jpg" class="d-block w-100" alt="Slide 14">
                         <div class="carousel-caption d-none d-md-block">
                             <p>Protoaniversario</p>
                         </div>
                     </div>
                 
-                    <button class="carousel-control-prev" type="button" data-bs-target="#dianaCarousel"
+                    <button class="carousel-control-prev" type="button" data-bs-target="#dianaCarouselSecond"
                         data-bs-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Previous</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#dianaCarousel"
+                    <button class="carousel-control-next" type="button" data-bs-target="#dianaCarouselSecond"
                         data-bs-slide="next">
                         <span class="carousel-control-next-icon" aria-hidden="true"></span>
                         <span class="visually-hidden">Next</span>
                     </button>
                 </div>
             </div>
-        </div>
-    </div>
-    <div class="d-flex align-items-center justify-content-center min-vh-100 p-3">
-        <div class="glass-card rounded-4 p-4 shadow-lg w-100" style="max-width: 580px;">
+            </div>
+        </section>
+
+        <section class="text-grid" aria-label="Anniversary letters">
+        <div class="glass-card text-card rounded-4 p-4 shadow-lg w-100">
             <h1 class="display-6 mb-4 text-white">Annus primus</h1>
             <h1 class="display-6 mb-4 text-white">Querida Amortzito, Ma Lady Dianita bb...</h1>
 
@@ -295,7 +382,7 @@
             Con harto amor, tuyo de ti OGHS, asi como tu firmaste tu carta igual jajaja.<br><br>
         </div>
 
-        <div class="glass-card rounded-4 p-4 shadow-lg w-100" style="max-width: 580px;">
+        <div class="glass-card text-card rounded-4 p-4 shadow-lg w-100">
             <h1 class="display-6 mb-4 text-white">Annus secundus</h1>
             <h1 class="display-6 mb-4 text-white">Querida Amortzito, Ma Lady Dianita bb...</h1>
 
@@ -309,10 +396,10 @@
 
             Con harto amor, tuyo de ti OGHS, asi como tu firmaste tu carta igual jajaja.<br><br>
         </div>
-    </div>
+        </section>
 
-    <div class="d-flex align-items-center justify-content-center min-vh-100 p-3">
-        <div class="glass-card rounded-4 p-4 shadow-lg w-100" style="max-width: 580px;">
+    <section class="ticket-section" aria-label="Ticket system">
+        <div class="glass-card ticket-card rounded-4 p-4 shadow-lg w-100">
             <h1 class="display-6 mb-4 text-white">Sistema de Tickets de Amortzito</h1>
 
             El Sistema de Tickets de Amortzito es una gestión digital de solicitudes la cual esta a cargo de DFGC, mientras tenga asignadas las credenciales de Amortzito bb, podrá generar peticiones las cuales serán recibidas y evaluadas por el usuario OGHS y verificadas en una sesión de comité por la administradora DFGC, y en caso de ser aprobadas, el usuario OGHS estará obligado a cumplir con la petición solicitada en el tiempo y forma establecida durante la sesión de comité.<br><br>
@@ -320,7 +407,8 @@
             <!-- Button trigger modal -->
             <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">Generar ticket</button>
         </div>
-    </div>
+    </section>
+    </main>
 
     <!-- Modal -->
     <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
@@ -379,7 +467,7 @@
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-..." crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
     <script>
         const accordion = document.getElementById('accordionExample');
         const openTicketBtn = document.getElementById('openTicketBtn');
